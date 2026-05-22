@@ -1,0 +1,17 @@
+body{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background:#111;
+  color:white;
+  font-family:sans-serif;
+}
+
+.box{
+  text-align:center;
+}
+
+button{
+  padding:10px 20px;
+  font-size:20px;
+}
